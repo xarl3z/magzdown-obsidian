@@ -38,7 +38,7 @@ Changes apply instantly in any open Magzdown pane — no save button. The pane's
 
 ## Free and Pro
 
-The plugin is free and open source (MIT). The embedded Magzdown reader is free to use — all eight style presets' defaults, print typography, and both layouts included. The magzdown.com webapp offers an optional one-time Pro purchase that unlocks extra color themes, fonts, theme packs, and PDF/EPUB export; nothing in the plugin's core reading flow requires it.
+The plugin is free and open source (MIT). The embedded Magzdown reader is free to use, with every style preset's defaults, print typography, both layouts and PDF export. A free PDF has a small "Made with Magzdown" footer on each page. The magzdown.com webapp sells an optional one-time Pro purchase that removes the footer and adds EPUB export, extra color themes, fonts and theme packs. Nothing in the plugin's reading flow needs it.
 
 ## Requirements
 
